@@ -1,0 +1,12 @@
+{
+ "title": "Letter from the power company",
+ "tool": "tesseract 5.5.0",
+ "pages": [
+  {
+   "text": "Metro Power\nTo Kemi's Phone Repairs, Ikeja\n2026-06-11\n\nLetter from the power company\n\nOn 20 January 2027 the power in your street will be off from\n10:00 to 13:00. We change the transformer.\n\nYour meter number is 4418-7710. Please tell us if you have\nmachines that must-not stop.\n\nYours sincerely\nMetro Power",
+   "words": 52,
+   "confidence": 94.9,
+   "weak_words": 0
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "title": "Letter from the tax office",
+ "tool": "tesseract 5.5.0",
+ "pages": [
+  {
+   "text": "Stato Tax Office\n\nTo. Keimi’s Phone Repairs, Ibadan“\n2026-08-12\n\nLetter from the tax office\n\nFor the. year 2025 you have.to pay 498,750 naira. The last day\nis 30 April 2026.\n\nIf you pay late, we add 10.percent. You may pay in two parts\nif you ask us before that day. “\n\nYours sincerely.\nState Tax Office",
+   "words": 56,
+   "confidence": 85.1,
+   "weak_words": 6
+  }
+ ]
+}

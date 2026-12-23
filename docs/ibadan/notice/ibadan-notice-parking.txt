@@ -1,0 +1,4 @@
+PARKING
+Last changed: 2026-05-04
+
+Customers can park for 12 minutes in front of the shop. The place beside the gate belongs to the neighbour.

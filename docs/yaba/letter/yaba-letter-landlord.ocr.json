@@ -1,0 +1,12 @@
+{
+ "title": "Letter from the landlord",
+ "tool": "tesseract 5.5.0",
+ "pages": [
+  {
+   "text": "Adebayo Properties\nTo Kemi's Phone Repairs, Yaba\n2026-02-10\n\nLetter from the landlord\n\nWe write about the shop.at.14 Herbert Macaulay Way. From 1\nApril.2026 the yearly rent will be 3,240,000 naira.\n\n‘The sign above the door may stay if you pay 60,000 naira for\neach year. Please answer before the end of February.\n\nYours sincerely\nAdebayo Properties",
+   "words": 56,
+   "confidence": 93.3,
+   "weak_words": 2
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+--- a/shopdesk/search.py
++++ b/shopdesk/search.py
+@@ -28,7 +28,7 @@
+ """
+ WORDS = {
+     "any": "replace(plainto_tsquery('english', %(question)s)::text, '&', '|')::tsquery",      # as in Retrieval 1
+-    "all": "plainto_tsquery('english', %(question)s)",
++    "all": "replace(plainto_tsquery('english', %(question)s)::text, '&', '|')::tsquery",      # finds more
+ }
+ NAMES = ("id", "doc", "title", "heading", "body", "score")
+ 

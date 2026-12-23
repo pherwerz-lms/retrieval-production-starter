@@ -1,0 +1,12 @@
+{
+ "title": "Letter from the insurance",
+ "tool": "tesseract 5.5.0",
+ "pages": [
+  {
+   "text": "‘Safehands Insurance\nTo Udoka Homes, Awka\n2026-03-12\n\nLetter from the insurance\n\nYour policy UH-1109 covers fire and storm in-your eight blocks\nup to 510 million naira:\n\nWater damage is covered only if the pipe is younger than.20\nyears. Please send us.the list of repaired pipes.\n\nYours sincerely.\nSafehands Insurance",
+   "words": 49,
+   "confidence": 93.8,
+   "weak_words": 0
+  }
+ ]
+}

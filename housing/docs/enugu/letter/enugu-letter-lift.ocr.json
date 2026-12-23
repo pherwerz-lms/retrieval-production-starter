@@ -1,0 +1,12 @@
+{
+ "title": "Report about the lift",
+ "tool": "tesseract 5.5.0",
+ "pages": [
+  {
+   "text": "Upline Lifts\nTo Udoka Homes, Enugu\n2026-04-10\n\nReport about the lift\n\nWe have tested the lift on 4. November 2026. The rope is worn\nand must be changed within six weeks.\n\nUntil then; at most three people may ride together. Please put\nup a sign on each floor.\n\nYours sincerely\nUpline Lifts",
+   "words": 52,
+   "confidence": 95.1,
+   "weak_words": 0
+  }
+ ]
+}

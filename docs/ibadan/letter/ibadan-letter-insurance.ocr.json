@@ -1,0 +1,12 @@
+{
+ "title": "Letter from the insurance",
+ "tool": "tesseract 5.5.0",
+ "pages": [
+  {
+   "text": "a Safohands 1 Insurance © °\n‘To Kemi\" 's Phone Repairs, Ibadan\n: 2026-03-12\n\nLotter: frm the jnsurarice\n\nYour moe tuumber is. SH- 52206. It covers aaa in the shop\nup to-4, 000 ,000 naire in all,\n\n: A theft mat ‘be poncried tous s within 14 days, with the paper\n‘of thé police, Phones outside the locked cabinet. are.not\ncovered,\n\nYours pias\nSafehands Insurance.",
+   "words": 65,
+   "confidence": 65.3,
+   "weak_words": 23
+  }
+ ]
+}

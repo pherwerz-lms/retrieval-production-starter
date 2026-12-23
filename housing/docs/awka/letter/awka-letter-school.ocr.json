@@ -1,0 +1,12 @@
+{
+ "title": "Letter from a school",
+ "tool": "tesseract 5.5.0",
+ "pages": [
+  {
+   "text": "Sunrise Primary School\nTo Udoka Homes, Awka\n2026-08-12\n\nLetter from a school\nWe look for a:flat for a new teacher from 10 January 2027. She\nhas three children and would like two rooms on the ground\n\nfloor.\n\nThe school pays the deposit. May she see a flat in the week\nbefore?\n\nYours sincerely\nSunrise Primary. School",
+   "words": 56,
+   "confidence": 93.7,
+   "weak_words": 1
+  }
+ ]
+}

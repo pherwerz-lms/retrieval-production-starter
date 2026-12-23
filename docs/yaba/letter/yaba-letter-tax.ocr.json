@@ -1,0 +1,12 @@
+{
+ "title": "Letter from the tax office",
+ "tool": "tesseract 5.5.0",
+ "pages": [
+  {
+   "text": "State Tax Office\nTo Kemi's Phone Repairs, Yaba\n2026-08-10\n\nLetter from the tax office\n\nFor the year 2025 you have to pay 812,500 naira. The last day\nis 31. March 2026.\n\nIf you pay late, we add 10 percent. You may pay in two parts\nif you ask us before that day.\n\nYours sincerely\nState. Tax Office",
+   "words": 57,
+   "confidence": 91.9,
+   "weak_words": 2
+  }
+ ]
+}

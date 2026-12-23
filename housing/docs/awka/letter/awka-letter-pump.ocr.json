@@ -1,0 +1,12 @@
+{
+ "title": "Offer for a new pump",
+ "tool": "tesseract 5.5.0",
+ "pages": [
+  {
+   "text": "Blue River Pumps\nTo Udoka Homes, Awka\n2026-10-12\n\nOffer for a new pump\n\nWe offer you a pump of 5.5 kilowatts for the borehole at.\n1,420,000 naira. The work takes three days.\n\nThe offer is valid until 28 February 2027. The old pump is\ntaken back for 40,000 naira.\n\nYours sincerely\nBlue River Pumps",
+   "words": 54,
+   "confidence": 95.7,
+   "weak_words": 0
+  }
+ ]
+}

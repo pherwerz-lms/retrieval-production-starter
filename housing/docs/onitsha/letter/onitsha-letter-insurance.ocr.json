@@ -1,0 +1,12 @@
+{
+ "title": "Letter from the insurance",
+ "tool": "tesseract 5.5.0",
+ "pages": [
+  {
+   "text": "Safehands Insurarice\nTo Udoka Homes, Onitshia’\n2026-03-13\n\nme Letter from the irisurance:\n\n; art policy UH-1110 covers fire and storm in your sight blocks.\nUp to.480. million naira.\n\nWater. deimage’ is: covered éaly if the pipe is: —— than.15\n— Please send us'the list of oo pipes...\n\nYours. sincerely.\n_ Safehands Insurance",
+   "words": 52,
+   "confidence": 70.5,
+   "weak_words": 15
+  }
+ ]
+}

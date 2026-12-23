@@ -1,0 +1,4 @@
+PHONES TO BORROW
+Last changed: 2026-04-06
+
+We have 16 simple phones that customers can borrow during a long repair. They leave ₦10,000 as a security, and get it back with the phone.

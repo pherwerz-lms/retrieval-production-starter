@@ -1,0 +1,12 @@
+{
+ "title": "Letter from the insurance",
+ "tool": "tesseract 5.5.0",
+ "pages": [
+  {
+   "text": "Safehands Insurance\nTo Udoka Homes, Enugu\n2026-03-10\n\nLetter from the insurance\n\nYour policy UH-1107 covers fire and storm ‘in your eight blocks\nup to 420 million naira.\n\nWater damage is covered only if the pipe is younger than 25\nyears. Please send.us the list of repaired pipes.\n\nYours sincerely\nSafehands Insurance",
+   "words": 51,
+   "confidence": 94.3,
+   "weak_words": 1
+  }
+ ]
+}

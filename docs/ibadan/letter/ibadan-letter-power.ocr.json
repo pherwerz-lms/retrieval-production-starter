@@ -1,0 +1,12 @@
+{
+ "title": "Letter from the power company",
+ "tool": "tesseract 5.5.0",
+ "pages": [
+  {
+   "text": "Metro Power\nTo Kemi's Phone Repairs, Ibadan\n2026-06-12\n\nLetter from the power company.\n\nOn 11 January 2027 the power in your street will be off from\n8:00 to 17:00. We change the transformer.\n\nYour meter number is 6120-0458. Please tell us if you have\nmachines that must not stop.\n\nYours sincerely\nMetro Power",
+   "words": 53,
+   "confidence": 95.7,
+   "weak_words": 0
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "title": "Letter from the landlord",
+ "tool": "tesseract 5.5.0",
+ "pages": [
+  {
+   "text": "Adebayo Properties\nTo Kemi's Phone Repairs, Ikeja\n2026-02-11 .\n\nLetter from the landlord\n\nWe write about the shop at 7 Allen Avenue. From 1 April 2026\nthe yearly rent will be 4,515,000 naira.\n\nThe sign above the door may stay if you pay 85,000 naira for\neach year. Please answer before the end of February.\n\nYours sincerely\nAdebayo Properties",
+   "words": 59,
+   "confidence": 95.0,
+   "weak_words": 1
+  }
+ ]
+}

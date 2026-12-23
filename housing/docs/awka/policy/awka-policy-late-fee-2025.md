@@ -1,0 +1,11 @@
+# Fee for late rent in Awka
+
+Last changed: 2025-02-01
+
+## The fee
+
+Rent is due on the third day of the month. After the tenth day, a fee of 1,500 naira is added, once for each month.
+
+## When we let it go
+
+The first time in a year, the officer may take the fee off. Later, only the manager can.

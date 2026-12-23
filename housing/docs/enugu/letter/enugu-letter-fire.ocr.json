@@ -1,0 +1,12 @@
+{
+ "title": "Report of the fire inspection",
+ "tool": "tesseract 5.5.0",
+ "pages": [
+  {
+   "text": "State Fire Service\nTo Udoka Homes, Enugu\n2026-09-10\n\nReport of the fire inspection\n\nWe have looked at all blocks. In Palm Court, bicycles stand on\nthe way out. They must be gone within 10 days.\n\nThe extinguisher on floor 3 is empty. Please send us a photo\nof the new one.\n\nYours sincerely\nState Fire Service",
+   "words": 56,
+   "confidence": 96.0,
+   "weak_words": 0
+  }
+ ]
+}

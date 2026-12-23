@@ -1,0 +1,12 @@
+{
+ "title": "Letter from the lawyer",
+ "tool": "tesseract 5.5.0",
+ "pages": [
+  {
+   "text": "Chambers Ofodile\nTo Udoka Homes, Enugu\n2026-06-10\n\nLetter from the lawyer.\n\nIn the case about flat 12, the court has set a date: 2\nFebruary 2027. The opén rent is 162,000 naira.\n\nPlease bring the contract and all letters in the original: Do\nnot take any-part payment before that day.\n\nYours sincerely\nChambers Ofodile",
+   "words": 54,
+   "confidence": 94.6,
+   "weak_words": 1
+  }
+ ]
+}

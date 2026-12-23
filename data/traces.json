@@ -1,0 +1,41 @@
+{
+ "two-facts": {
+  "user": "sade",
+  "question": "What does FB-302 mean, and which firm delivers that part for a Redmi Note 12?",
+  "turns": [
+   {"search": "bench code FB-302"},
+   {"search": "Which supplier delivers screens for the Redmi Note 12?"},
+   {"search": "KP-RN12-SCR"},
+   {"answer": "FB-302 means that the panel is broken. Greenfield Screens delivers the screen for the Redmi Note 12."}
+  ]
+ },
+ "compare": {
+  "user": "ngozi",
+  "question": "Compare how the income changed in January and in October 2026.",
+  "turns": [
+   {"search": "income in January 2026"},
+   {"search": "income in October 2026"},
+   {"answer": "In January 2026 the income fell by 6 percent, and in October 2026 it rose by 5 percent."}
+  ]
+ },
+ "nothing": {
+  "user": "bola",
+  "question": "Do we repair laptops?",
+  "turns": [
+   {"search": "repair of laptops"},
+   {"search": "laptop repair price"},
+   {"search": "computers and notebooks"},
+   {"search": "which devices do we repair"},
+   {"search": "laptop screen"},
+   {"answer": "The sources do not say."}
+  ]
+ },
+ "one-search": {
+  "user": "tunde",
+  "question": "What temperature is the soldering iron set to for charging ports?",
+  "turns": [
+   {"search": "soldering iron temperature for charging ports"},
+   {"answer": "The iron is set to 350 degrees for ports."}
+  ]
+ }
+}

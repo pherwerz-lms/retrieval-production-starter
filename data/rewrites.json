@@ -1,0 +1,162 @@
+{
+ "q02": {
+  "made_up": "On Saturday the shop is open from 10:00 to 16:00."
+ },
+ "q05": {
+  "made_up": "Customers can park in front of the shop for up to 30 minutes."
+ },
+ "q09": {
+  "made_up": "If you are ill, call the manager in the morning before the shop opens."
+ },
+ "q11": {
+  "several": [
+   "swollen battery, the back cover is lifting",
+   "What do I do with a phone whose battery has swollen?"
+  ],
+  "made_up": "If the battery is swollen, switch the phone off and do not press on it. Put it in a safe place away from anything that burns."
+ },
+ "q12": {
+  "several": [
+   "power cut in the shop",
+   "How long do lamps and till work without power?"
+  ],
+  "made_up": "During a power cut, the emergency battery keeps the lights and the till running for two hours."
+ },
+ "q13": {
+  "several": [
+   "foggy photos",
+   "The camera takes blurred pictures with a grey veil"
+  ],
+  "made_up": "A grey haze on photos comes from dirt or moisture on the camera lens. Clean the glass with a soft cloth."
+ },
+ "q14": {
+  "several": [
+   "recycling of old batteries",
+   "Who collects old batteries from the shop?"
+  ],
+  "made_up": "The recycling firm collects our old batteries once a month."
+ },
+ "q15": {
+  "several": [
+   "loan phone during a long repair",
+   "Phones that customers can borrow"
+  ],
+  "made_up": "We can lend customers a simple phone while theirs is being repaired."
+ },
+ "q16": {
+  "several": [
+   "battery fire",
+   "What to do when a battery smokes"
+  ],
+  "made_up": "If a phone smokes, leave the room at once and call the fire service."
+ },
+ "q17": {
+  "several": [
+   "soldering temperature for a charging port",
+   "setting of the soldering iron"
+  ],
+  "made_up": "For the charging port, set the soldering iron to 350 degrees."
+ },
+ "q18": {
+  "several": [
+   "phone switches off at 30 percent",
+   "The phone shuts down before the battery is empty"
+  ],
+  "made_up": "A phone that switches off at 30 percent usually has an old battery that must be changed."
+ },
+ "q19": {
+  "made_up": "In March 2026 the income rose by 4 percent.",
+  "filters": {
+   "kind": "report"
+  }
+ },
+ "q27": {
+  "made_up": "A new screen for the Tecno Camon 20 costs 55,000 naira.",
+  "filters": {
+   "kind": "price"
+  }
+ },
+ "q32": {
+  "filters": {
+   "kind": "price"
+  }
+ },
+ "q35": {
+  "filters": {
+   "kind": "letter"
+  }
+ },
+ "q36": {
+  "filters": {
+   "kind": "letter"
+  }
+ },
+ "q39": {
+  "made_up": "A new screen is guaranteed for 90 days."
+ },
+ "q40": {
+  "made_up": "The fast lane costs 5,000 naira extra."
+ },
+ "q42": {
+  "filters": {
+   "kind": "policy",
+   "as_of": "2025-06-01"
+  }
+ },
+ "q43": {
+  "filters": {
+   "kind": "policy",
+   "as_of": "2024-07-01"
+  }
+ },
+ "q47": {
+  "several": [
+   "price of a new battery for an iPhone 11",
+   "How long is a new battery guaranteed?"
+  ]
+ },
+ "q48": {
+  "several": [
+   "Which supplier delivers batteries for the Tecno Spark 10?",
+   "Tecno Spark 10 battery: number of screws"
+  ]
+ },
+ "q49": {
+  "several": [
+   "income in January 2026",
+   "income in October 2026"
+  ]
+ },
+ "q50": {
+  "several": [
+   "What does bench code FB-302 mean?",
+   "Which supplier delivers screens for the Redmi Note 12?"
+  ]
+ },
+ "q51": {
+  "several": [
+   "price of cleaning a charging port",
+   "opening hours on weekdays"
+  ]
+ },
+ "q52": {
+  "several": [
+   "price of drying a wet phone",
+   "What should a customer do with a wet phone?"
+  ]
+ },
+ "q53": {
+  "alone": "How long is a new screen for an iPhone 11 guaranteed?",
+  "made_up": "The new screen is guaranteed for 90 days."
+ },
+ "q54": {
+  "alone": "What should I watch out for when I change the battery of an Infinix Hot 30?",
+  "made_up": "Be careful with the glue and the flex cable when you change the battery."
+ },
+ "q55": {
+  "alone": "By how much did the income change in August 2026?"
+ },
+ "q56": {
+  "alone": "How much does the fast lane cost?"
+ }
+}

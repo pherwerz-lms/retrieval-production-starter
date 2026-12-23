@@ -1,0 +1,12 @@
+{
+ "title": "Report of the fire inspection",
+ "tool": "tesseract 5.5.0",
+ "pages": [
+  {
+   "text": "State Fire Service\nTo Kemi's Phone Repairs, Ibadan\n2026-04-12\n\nReport of the fire inspection\n\nWe visited your shop on 2 June 2026. The two extinguishers are\nin order. The next visit:is due in December 2026.\n\nThe back:door:must stay free. We found eleven boxes in front\nof it. Batteries must lie in a metal box with sand.\n\nYours sincerely\nState Fire Service",
+   "words": 61,
+   "confidence": 94.2,
+   "weak_words": 1
+  }
+ ]
+}

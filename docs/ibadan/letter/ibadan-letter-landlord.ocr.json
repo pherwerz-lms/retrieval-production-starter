@@ -1,0 +1,12 @@
+{
+ "title": "Letter from the landlord",
+ "tool": "tesseract 5.5.0",
+ "pages": [
+  {
+   "text": "Adebayo Properties\nTo Kemi's Phone Repairs; Ibadan -:\n2026-02-12\n\nLetter from the landlord\n\nWe. write about the shop at 22:Iwo Road.:From 1 April 2026 the\nyearly rent will be 1,960,000 naira.\n\nThe sign above the door may stay if you pay. 30,000 naira for\neach year: Please answer before the end of February. B\n\nYours sincerely\nAdebayo Properties",
+   "words": 58,
+   "confidence": 83.7,
+   "weak_words": 8
+  }
+ ]
+}

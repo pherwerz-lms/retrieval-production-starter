@@ -1,0 +1,12 @@
+{
+ "title": "Letter from the insurance",
+ "tool": "tesseract 5.5.0",
+ "pages": [
+  {
+   "text": "Safehands Insurance\nTo Kemi's Phone Repairs, Ikeja\n2026-03-11\n\nLetter from the insurance\n\nYour policy number is SH-40991. It covers’ phones in the shop\nup to 9,500,000 naira in all.\n\nA theft must be reported to us within 7 days, with the paper\nof the police. Phones outside the locked cabinet are not\ncovered.\n\nYours sincerely\nSafehands Insurance",
+   "words": 57,
+   "confidence": 92.5,
+   "weak_words": 0
+  }
+ ]
+}

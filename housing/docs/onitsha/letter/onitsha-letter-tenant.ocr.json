@@ -1,0 +1,12 @@
+{
+ "title": "Letter from a tenant",
+ "tool": "tesseract 5.5.0",
+ "pages": [
+  {
+   "text": "Family Nnamdi\nTo Udoka Homes, Onitsha\n2026-05-13\n\nLetter from a tenant\n\nFor six weeks, the lamp on our stairs has been dark. My mother\nis 78 years old and has fallen on the second floor.\n\nWe have told the caretaker twice. Please answer us in writing,\nbefore 19 December 2026.\n\nYours sincerely\nFamily Nnamdi",
+   "words": 54,
+   "confidence": 93.6,
+   "weak_words": 1
+  }
+ ]
+}

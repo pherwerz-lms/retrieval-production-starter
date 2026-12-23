@@ -1,0 +1,12 @@
+{
+ "title": "Letter from a school",
+ "tool": "tesseract 5.5.0",
+ "pages": [
+  {
+   "text": "Sunrise Primary School\nTo Udoka Homes, Onitsha\n2026-08-13\n\nLetter from a school\n\nWe look for a flat for a new teacher from 1 February 2027. She\nhas two children.and would like two rooms on the ground floor.\n\nThe school pays the deposit. May she see a flat in the week\nbefore?\n\nYours sincerely\nSunrise Primary School",
+   "words": 56,
+   "confidence": 93.3,
+   "weak_words": 2
+  }
+ ]
+}

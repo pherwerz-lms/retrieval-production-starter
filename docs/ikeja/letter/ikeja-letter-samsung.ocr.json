@@ -1,0 +1,12 @@
+{
+ "title": "Letter about genuine parts",
+ "tool": "tesseract 5.5.0",
+ "pages": [
+  {
+   "text": "Sunrise Electronics\nTo Kemi's Phone Repairs, Ikeja\n2026-07-11\n\nLetter about genuine parts\n\nFrom 1 February 2027 you neéd a new code to register Samsung\nparts. Your shop number is SR-131.\n\nEach technician signs in with a name of their own. The old\nsharéd password stops working on the same day. .\n\nYour's sincerely\nSunrise Electronics",
+   "words": 55,
+   "confidence": 91.6,
+   "weak_words": 3
+  }
+ ]
+}

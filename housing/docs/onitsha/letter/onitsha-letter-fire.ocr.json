@@ -1,0 +1,12 @@
+{
+ "title": "Report of the fire inspection",
+ "tool": "tesseract 5.5.0",
+ "pages": [
+  {
+   "text": "State Fire Service\nTo Udoka Homes, Onitsha\n2026-09-13\n\nReport of the fire inspection\n\nWe have looked at all blocks. In Bridge View, bicycles stand\non the way out. They must be gone within 7 days.\n\nThe extinguisher on floor. 5 is-empty. Please send us a photo\nof the new one.\n\nYours sincerely\nState-Fire Service",
+   "words": 54,
+   "confidence": 91.8,
+   "weak_words": 1
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+HOURS OF THE GENERATOR
+Last changed: 2026-03-08
+
+In a power cut, the generator runs from 17:00 to 23:00. It feeds the pumps and the lights on the stairs, and no flats.

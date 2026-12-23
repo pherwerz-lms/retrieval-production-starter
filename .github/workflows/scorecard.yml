@@ -1,0 +1,18 @@
+# On every pull request: build the service, load the documents, and compare the scorecard and the access rules.
+name: scorecard
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  scorecard:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - run: docker compose up -d --build --wait
+      - run: ./shop reset 8
+      - run: ./shop check
+      - run: ./shop python -m pytest -q -p no:cacheprovider

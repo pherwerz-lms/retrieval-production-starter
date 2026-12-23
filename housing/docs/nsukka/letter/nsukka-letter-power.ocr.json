@@ -1,0 +1,12 @@
+{
+ "title": "Letter from the power company",
+ "tool": "tesseract 5.5.0",
+ "pages": [
+  {
+   "text": "Eastern Light\nTo Udoka Homes, Nsukka\n2026-07-11\n\nLetter from the power company\n\nFrom. 1 January 2027 a new tariff is valid. One unit costs 64\nnaira for the stairs and pumps.\n\nThe transformer in your street is changed on 19 January 2027.\nThe power is off from 8:00 to 16:00 on that day.\n\nYours sincerely\nEastern Light",
+   "words": 57,
+   "confidence": 91.3,
+   "weak_words": 2
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "title": "Letter from the insurance",
+ "tool": "tesseract 5.5.0",
+ "pages": [
+  {
+   "text": "Safehands Insurance\nTo Kemi's Phone Repairs, Yaba\n2026-03-10\n\nLetter from the insurance\n\nYour policy number is SH-40718. It covers phones inthe shop\nup to’6,000,000 naira in all.\n\nA theft must be reported to us within 7 days; with the paper\nof the police. Phones-outside the locked cabinet are not\ncovered.\n\nYours sincerely\nSafehands Insurance",
+   "words": 54,
+   "confidence": 91.4,
+   "weak_words": 3
+  }
+ ]
+}

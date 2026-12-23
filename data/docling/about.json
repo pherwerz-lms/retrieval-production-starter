@@ -1,0 +1,99 @@
+{
+ "tool": "docling",
+ "version": "2.159.1",
+ "ocr": false,
+ "date": "2026-12-22",
+ "most_memory_mb": 1297,
+ "files": [
+  {
+   "id": "yaba-price-screens",
+   "tables": 2,
+   "seconds": 3.9
+  },
+  {
+   "id": "yaba-price-ports",
+   "tables": 2,
+   "seconds": 3.3
+  },
+  {
+   "id": "yaba-price-software",
+   "tables": 2,
+   "seconds": 3.4
+  },
+  {
+   "id": "yaba-price-tablets",
+   "tables": 2,
+   "seconds": 4.7
+  },
+  {
+   "id": "yaba-handbook-safety",
+   "tables": 1,
+   "seconds": 3.8
+  },
+  {
+   "id": "yaba-handbook-training",
+   "tables": 1,
+   "seconds": 3.7
+  },
+  {
+   "id": "ikeja-price-screens",
+   "tables": 2,
+   "seconds": 6.2
+  },
+  {
+   "id": "ikeja-price-ports",
+   "tables": 2,
+   "seconds": 6.0
+  },
+  {
+   "id": "ikeja-price-software",
+   "tables": 2,
+   "seconds": 6.0
+  },
+  {
+   "id": "ikeja-price-tablets",
+   "tables": 2,
+   "seconds": 5.5
+  },
+  {
+   "id": "ikeja-handbook-safety",
+   "tables": 1,
+   "seconds": 5.9
+  },
+  {
+   "id": "ikeja-handbook-training",
+   "tables": 1,
+   "seconds": 2.4
+  },
+  {
+   "id": "ibadan-price-screens",
+   "tables": 2,
+   "seconds": 4.8
+  },
+  {
+   "id": "ibadan-price-ports",
+   "tables": 2,
+   "seconds": 3.5
+  },
+  {
+   "id": "ibadan-price-software",
+   "tables": 0,
+   "seconds": 1.2
+  },
+  {
+   "id": "ibadan-price-tablets",
+   "tables": 2,
+   "seconds": 3.5
+  },
+  {
+   "id": "ibadan-handbook-safety",
+   "tables": 1,
+   "seconds": 4.1
+  },
+  {
+   "id": "ibadan-handbook-training",
+   "tables": 1,
+   "seconds": 3.8
+  }
+ ]
+}

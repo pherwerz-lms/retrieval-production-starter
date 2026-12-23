@@ -1,0 +1,12 @@
+{
+ "title": "Letter from the lawyer",
+ "tool": "tesseract 5.5.0",
+ "pages": [
+  {
+   "text": "Chambers Ofodile\nTo Udoka Homes, Awka\n2026-06-12\n\nLetter from the lawyer\n\nIn the case about flat 31, the court has set a date: 26\nJanuary 2027. The open rent is 194,400 naira.\n\nPlease bring the contract and all letters in the original. Do\nnot take any part payment before that day.\n\nYours sincerely\nChambers Ofodile",
+   "words": 55,
+   "confidence": 95.4,
+   "weak_words": 0
+  }
+ ]
+}

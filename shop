@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+# Runs a command inside the running service:  ./shop status   ./shop psql app   ./shop python -m pytest
+set -e
+cd "$(dirname "$0")"
+[ -t 0 ] && [ -t 1 ] && tty="" || tty="-T"
+case "$1" in
+  psql)   who="${2:-owner}"; shift; [ $# -gt 0 ] && shift
+          exec docker compose exec $tty -e PGPASSWORD=practice db psql -h 127.0.0.1 -U "shop_$who" -d shop "$@" ;;
+  python) exec docker compose exec $tty api "$@" ;;
+  *)      exec docker compose exec $tty api python -m shopdesk.cli "$@" ;;
+esac

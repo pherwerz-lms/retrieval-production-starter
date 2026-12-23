@@ -1,0 +1,12 @@
+{
+ "title": "Letter from a school",
+ "tool": "tesseract 5.5.0",
+ "pages": [
+  {
+   "text": "Bright Future College\nTo Kemi's Phone Repairs, Yaba\n2026-05-10\n\nLetter from a school\n\nWe thank you for the repair of 18 tablets. The parents were\nvery content.\n\n‘We would like to come back in February 2027 with 40 more. Can\nyou make us a price forall of them together?\n\nYours sincerely\nBright Future College",
+   "words": 54,
+   "confidence": 94.9,
+   "weak_words": 0
+  }
+ ]
+}

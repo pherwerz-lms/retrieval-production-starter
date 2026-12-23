@@ -1,0 +1,62 @@
+[
+ {
+  "name": "chidi",
+  "branch": "enugu",
+  "role": "caretaker"
+ },
+ {
+  "name": "adaeze",
+  "branch": "enugu",
+  "role": "officer"
+ },
+ {
+  "name": "obinna",
+  "branch": "enugu",
+  "role": "manager"
+ },
+ {
+  "name": "uche",
+  "branch": "nsukka",
+  "role": "caretaker"
+ },
+ {
+  "name": "ifeoma",
+  "branch": "nsukka",
+  "role": "officer"
+ },
+ {
+  "name": "kene",
+  "branch": "nsukka",
+  "role": "manager"
+ },
+ {
+  "name": "emeka",
+  "branch": "awka",
+  "role": "caretaker"
+ },
+ {
+  "name": "nneka",
+  "branch": "awka",
+  "role": "officer"
+ },
+ {
+  "name": "somto",
+  "branch": "awka",
+  "role": "manager"
+ },
+ {
+  "name": "ikenna",
+  "branch": "onitsha",
+  "role": "caretaker"
+ },
+ {
+  "name": "chioma",
+  "branch": "onitsha",
+  "role": "officer"
+ },
+ {
+  "name": "zina",
+  "branch": "onitsha",
+  "role": "manager"
+ }
+]

@@ -1,0 +1,12 @@
+{
+ "title": "Letter from the insurance",
+ "tool": "tesseract 5.5.0",
+ "pages": [
+  {
+   "text": "Safehands Insurance\nTo Udoka Homes, Nsukka\n2026-03-11\n\nLetter from the insurance\n\n. Your policy UH-1108 covers ao and storm in your ROE blocks\nup to 260 million naira.\n\nWater damage is covered only. if thie pipe.is younger than 25\nyears: Please send us the list of repaired pipes. 7\n\n‘Yours sincerely.\nSafehands Insurance",
+   "words": 53,
+   "confidence": 84.9,
+   "weak_words": 6
+  }
+ ]
+}

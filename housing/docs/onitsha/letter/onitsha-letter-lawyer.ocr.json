@@ -1,0 +1,12 @@
+{
+ "title": "Letter from the lawyer",
+ "tool": "tesseract 5.5.0",
+ "pages": [
+  {
+   "text": "Chambers Ofodile\nTo Udoka Homes, Onitsha\n2026-06-13\n\nLetter from the lawyer\n\nIn the case about flat 19, the court has set a date: 16\nFebruary: 2027. The open rent is 248,400 naira.\n\nPlease bring the contract and all letters in the original. Do\nnot take any part payment before that day.\n\nYours sincerely\nChambers Ofodile",
+   "words": 55,
+   "confidence": 88.2,
+   "weak_words": 5
+  }
+ ]
+}

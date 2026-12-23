@@ -1,0 +1,4 @@
+THE CARD READER
+Last changed: 2026-02-01
+
+The card reader was changed on 3 March 2026. The new one asks for the amount first. If it shows E12, pull the plug, count to ten and try again.

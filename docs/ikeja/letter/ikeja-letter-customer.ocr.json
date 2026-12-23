@@ -1,0 +1,12 @@
+{
+ "title": "Letter from a customer",
+ "tool": "tesseract 5.5.0",
+ "pages": [
+  {
+   "text": "Mrs Folashade Ojo\nTo Kemi's Phone Repairs, Ikeja\n2026-09-11\n\nLetter from a customer\n\nMy phone was with you for twelve days, and nobady called me.\nThe job number is K-11862.\n\nThe repair itself is good. I only ask that you tell’ people\nwhen.a part is late.\n\nYours sincerely\nMrs Folashade Ojo",
+   "words": 51,
+   "confidence": 91.3,
+   "weak_words": 2
+  }
+ ]
+}

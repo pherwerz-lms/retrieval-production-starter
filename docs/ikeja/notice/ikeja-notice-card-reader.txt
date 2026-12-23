@@ -1,0 +1,4 @@
+THE CARD READER
+Last changed: 2026-03-08
+
+The card reader was changed on 9 June 2026. The new one asks for the amount first. If it shows E14, pull the plug, count to ten and try again.

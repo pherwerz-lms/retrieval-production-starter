@@ -1,0 +1,12 @@
+{
+ "title": "Letter from the power company",
+ "tool": "tesseract 5.5.0",
+ "pages": [
+  {
+   "text": "Metro Power\nTo. Kemi's Phone Repairs, Yaba\n2026-06-10\n\nLetter from the power company\n\nOn 14 January 2027 the power in your street will be off from\n~ 9:00 to 15:00. We change the transformer.\n\nYour meter number is 4417-2093. Please tell us if you have\nmachines that must not stop.\n\nYours sincerely\nMetro Power",
+   "words": 54,
+   "confidence": 93.7,
+   "weak_words": 2
+  }
+ ]
+}

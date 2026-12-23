@@ -1,0 +1,57 @@
+# The whole service: a database, an API and a worker. The code is mounted, so a change needs a restart and no new image.
+services:
+  db:
+    image: pgvector/pgvector:1.0.0-pg18
+    environment:
+      POSTGRES_DB: shop
+      POSTGRES_PASSWORD: practice       # only for practice, and only reachable from the other two services
+    command: ["postgres", "-c", "shared_buffers=256MB", "-c", "max_wal_size=2GB"]
+    shm_size: 1gb                       # room for a parallel index build, module 7
+    volumes:
+      - data:/var/lib/postgresql
+      - ./db/roles.sql:/docker-entrypoint-initdb.d/roles.sql:ro
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres", "-d", "shop"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+  api:
+    build: &build
+      context: .
+      args:
+        MODELS: ${MODELS:-0}            # 1 adds the embedding models' packages, about 1.5 GB
+    command: ["uvicorn", "shopdesk.api:app", "--host", "0.0.0.0", "--port", "8000"]
+    init: true
+    environment: &environment
+      HF_HOME: /models
+      ANSWERS: ${ANSWERS:-saved}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+    ports:
+      - "127.0.0.1:${SHOP_PORT:-8000}:8000"
+    volumes: &volumes
+      - .:/app:ro
+      - models:/models
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health')"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  worker:
+    build: *build
+    command: ["python", "-m", "shopdesk.worker"]
+    init: true
+    environment: *environment
+    volumes: *volumes
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  data:
+  models:

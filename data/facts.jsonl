@@ -1,0 +1,238 @@
+{"chunk": "yaba-supplier-adex#what-we-use-them-for", "source": "Adex Mobile Parts", "source_kind": "supplier", "relation": "supplies", "target": "KP-TS10-BAT", "target_kind": "part"}
+{"chunk": "yaba-supplier-adex#what-we-use-them-for", "source": "Adex Mobile Parts", "source_kind": "supplier", "relation": "supplies", "target": "KP-TC20-BAT", "target_kind": "part"}
+{"chunk": "yaba-supplier-adex#what-we-use-them-for", "source": "Adex Mobile Parts", "source_kind": "supplier", "relation": "supplies", "target": "KP-IH30-BAT", "target_kind": "part"}
+{"chunk": "yaba-supplier-adex#what-we-use-them-for", "source": "Adex Mobile Parts", "source_kind": "supplier", "relation": "supplies", "target": "KP-IN30-BAT", "target_kind": "part"}
+{"chunk": "yaba-supplier-adex#what-we-use-them-for", "source": "Adex Mobile Parts", "source_kind": "supplier", "relation": "supplies", "target": "KP-TS10-PRT", "target_kind": "part"}
+{"chunk": "yaba-supplier-adex#what-we-use-them-for", "source": "Adex Mobile Parts", "source_kind": "supplier", "relation": "supplies", "target": "KP-IH30-PRT", "target_kind": "part"}
+{"chunk": "yaba-supplier-adex#delivery-and-contact", "source": "Adex Mobile Parts", "source_kind": "supplier", "relation": "contact", "target": "Mrs Adeyemi", "target_kind": "person"}
+{"chunk": "yaba-supplier-greenfield#what-we-use-them-for", "source": "Greenfield Screens", "source_kind": "supplier", "relation": "supplies", "target": "KP-TS10-SCR", "target_kind": "part"}
+{"chunk": "yaba-supplier-greenfield#what-we-use-them-for", "source": "Greenfield Screens", "source_kind": "supplier", "relation": "supplies", "target": "KP-TC20-SCR", "target_kind": "part"}
+{"chunk": "yaba-supplier-greenfield#what-we-use-them-for", "source": "Greenfield Screens", "source_kind": "supplier", "relation": "supplies", "target": "KP-IH30-SCR", "target_kind": "part"}
+{"chunk": "yaba-supplier-greenfield#what-we-use-them-for", "source": "Greenfield Screens", "source_kind": "supplier", "relation": "supplies", "target": "KP-SA14-SCR", "target_kind": "part"}
+{"chunk": "yaba-supplier-greenfield#what-we-use-them-for", "source": "Greenfield Screens", "source_kind": "supplier", "relation": "supplies", "target": "KP-SA54-SCR", "target_kind": "part"}
+{"chunk": "yaba-supplier-greenfield#what-we-use-them-for", "source": "Greenfield Screens", "source_kind": "supplier", "relation": "supplies", "target": "KP-RN12-SCR", "target_kind": "part"}
+{"chunk": "yaba-supplier-greenfield#delivery-and-contact", "source": "Greenfield Screens", "source_kind": "supplier", "relation": "contact", "target": "Mr Bello", "target_kind": "person"}
+{"chunk": "yaba-supplier-orchard#what-we-use-them-for", "source": "Orchard Parts Ltd", "source_kind": "supplier", "relation": "supplies", "target": "KP-AP11-BAT", "target_kind": "part"}
+{"chunk": "yaba-supplier-orchard#what-we-use-them-for", "source": "Orchard Parts Ltd", "source_kind": "supplier", "relation": "supplies", "target": "KP-AP11-SCR", "target_kind": "part"}
+{"chunk": "yaba-supplier-orchard#what-we-use-them-for", "source": "Orchard Parts Ltd", "source_kind": "supplier", "relation": "supplies", "target": "KP-AP13-BAT", "target_kind": "part"}
+{"chunk": "yaba-supplier-orchard#what-we-use-them-for", "source": "Orchard Parts Ltd", "source_kind": "supplier", "relation": "supplies", "target": "KP-AP13-SCR", "target_kind": "part"}
+{"chunk": "yaba-supplier-orchard#what-we-use-them-for", "source": "Orchard Parts Ltd", "source_kind": "supplier", "relation": "supplies", "target": "KP-AP11-PRT", "target_kind": "part"}
+{"chunk": "yaba-supplier-orchard#delivery-and-contact", "source": "Orchard Parts Ltd", "source_kind": "supplier", "relation": "contact", "target": "Chidinma", "target_kind": "person"}
+{"chunk": "yaba-supplier-sunrise#what-we-use-them-for", "source": "Sunrise Electronics", "source_kind": "supplier", "relation": "supplies", "target": "KP-SA14-BAT", "target_kind": "part"}
+{"chunk": "yaba-supplier-sunrise#what-we-use-them-for", "source": "Sunrise Electronics", "source_kind": "supplier", "relation": "supplies", "target": "KP-SA54-BAT", "target_kind": "part"}
+{"chunk": "yaba-supplier-sunrise#what-we-use-them-for", "source": "Sunrise Electronics", "source_kind": "supplier", "relation": "supplies", "target": "KP-SA14-PRT", "target_kind": "part"}
+{"chunk": "yaba-supplier-sunrise#what-we-use-them-for", "source": "Sunrise Electronics", "source_kind": "supplier", "relation": "supplies", "target": "KP-SA54-PRT", "target_kind": "part"}
+{"chunk": "yaba-supplier-sunrise#delivery-and-contact", "source": "Sunrise Electronics", "source_kind": "supplier", "relation": "contact", "target": "Mr Okafor", "target_kind": "person"}
+{"chunk": "yaba-supplier-redline#what-we-use-them-for", "source": "Redline Trading", "source_kind": "supplier", "relation": "supplies", "target": "KP-RN12-BAT", "target_kind": "part"}
+{"chunk": "yaba-supplier-redline#what-we-use-them-for", "source": "Redline Trading", "source_kind": "supplier", "relation": "supplies", "target": "KP-RN12-PRT", "target_kind": "part"}
+{"chunk": "yaba-supplier-redline#delivery-and-contact", "source": "Redline Trading", "source_kind": "supplier", "relation": "contact", "target": "Zainab", "target_kind": "person"}
+{"chunk": "yaba-supplier-greenloop#delivery-and-contact", "source": "Greenloop Recycling", "source_kind": "supplier", "relation": "contact", "target": "Mr Eze", "target_kind": "person"}
+{"chunk": "yaba-supplier-swift#delivery-and-contact", "source": "Swift Riders", "source_kind": "supplier", "relation": "contact", "target": "Kunle", "target_kind": "person"}
+{"chunk": "yaba-supplier-kolapo#delivery-and-contact", "source": "Kolapo Tools", "source_kind": "supplier", "relation": "contact", "target": "Mr Kolapo", "target_kind": "person"}
+{"chunk": "yaba-supplier-safehands#delivery-and-contact", "source": "Safehands Insurance", "source_kind": "supplier", "relation": "contact", "target": "Mrs Lawal", "target_kind": "person"}
+{"chunk": "yaba-guide-spark10-battery#before-you-start", "source": "Tecno Spark 10", "source_kind": "phone", "relation": "needs", "target": "KP-TS10-BAT", "target_kind": "part"}
+{"chunk": "yaba-guide-spark10-screen#before-you-start", "source": "Tecno Spark 10", "source_kind": "phone", "relation": "needs", "target": "KP-TS10-SCR", "target_kind": "part"}
+{"chunk": "yaba-guide-spark10-port#before-you-start", "source": "Tecno Spark 10", "source_kind": "phone", "relation": "needs", "target": "KP-TS10-PRT", "target_kind": "part"}
+{"chunk": "yaba-guide-camon20-battery#before-you-start", "source": "Tecno Camon 20", "source_kind": "phone", "relation": "needs", "target": "KP-TC20-BAT", "target_kind": "part"}
+{"chunk": "yaba-guide-camon20-screen#before-you-start", "source": "Tecno Camon 20", "source_kind": "phone", "relation": "needs", "target": "KP-TC20-SCR", "target_kind": "part"}
+{"chunk": "yaba-guide-camon20-port#before-you-start", "source": "Tecno Camon 20", "source_kind": "phone", "relation": "needs", "target": "KP-TC20-PRT", "target_kind": "part"}
+{"chunk": "yaba-guide-hot30-battery#before-you-start", "source": "Infinix Hot 30", "source_kind": "phone", "relation": "needs", "target": "KP-IH30-BAT", "target_kind": "part"}
+{"chunk": "yaba-guide-hot30-screen#before-you-start", "source": "Infinix Hot 30", "source_kind": "phone", "relation": "needs", "target": "KP-IH30-SCR", "target_kind": "part"}
+{"chunk": "yaba-guide-hot30-port#before-you-start", "source": "Infinix Hot 30", "source_kind": "phone", "relation": "needs", "target": "KP-IH30-PRT", "target_kind": "part"}
+{"chunk": "yaba-guide-note30-battery#before-you-start", "source": "Infinix Note 30", "source_kind": "phone", "relation": "needs", "target": "KP-IN30-BAT", "target_kind": "part"}
+{"chunk": "yaba-guide-note30-screen#before-you-start", "source": "Infinix Note 30", "source_kind": "phone", "relation": "needs", "target": "KP-IN30-SCR", "target_kind": "part"}
+{"chunk": "yaba-guide-note30-port#before-you-start", "source": "Infinix Note 30", "source_kind": "phone", "relation": "needs", "target": "KP-IN30-PRT", "target_kind": "part"}
+{"chunk": "yaba-guide-itela70-battery#before-you-start", "source": "itel A70", "source_kind": "phone", "relation": "needs", "target": "KP-IA70-BAT", "target_kind": "part"}
+{"chunk": "yaba-guide-itela70-screen#before-you-start", "source": "itel A70", "source_kind": "phone", "relation": "needs", "target": "KP-IA70-SCR", "target_kind": "part"}
+{"chunk": "yaba-guide-itela70-port#before-you-start", "source": "itel A70", "source_kind": "phone", "relation": "needs", "target": "KP-IA70-PRT", "target_kind": "part"}
+{"chunk": "yaba-guide-galaxya14-battery#before-you-start", "source": "Samsung Galaxy A14", "source_kind": "phone", "relation": "needs", "target": "KP-SA14-BAT", "target_kind": "part"}
+{"chunk": "yaba-guide-galaxya14-screen#before-you-start", "source": "Samsung Galaxy A14", "source_kind": "phone", "relation": "needs", "target": "KP-SA14-SCR", "target_kind": "part"}
+{"chunk": "yaba-guide-galaxya14-port#before-you-start", "source": "Samsung Galaxy A14", "source_kind": "phone", "relation": "needs", "target": "KP-SA14-PRT", "target_kind": "part"}
+{"chunk": "yaba-guide-galaxya54-battery#before-you-start", "source": "Samsung Galaxy A54", "source_kind": "phone", "relation": "needs", "target": "KP-SA54-BAT", "target_kind": "part"}
+{"chunk": "yaba-guide-galaxya54-screen#before-you-start", "source": "Samsung Galaxy A54", "source_kind": "phone", "relation": "needs", "target": "KP-SA54-SCR", "target_kind": "part"}
+{"chunk": "yaba-guide-galaxya54-port#before-you-start", "source": "Samsung Galaxy A54", "source_kind": "phone", "relation": "needs", "target": "KP-SA54-PRT", "target_kind": "part"}
+{"chunk": "yaba-guide-iphone11-battery#before-you-start", "source": "iPhone 11", "source_kind": "phone", "relation": "needs", "target": "KP-AP11-BAT", "target_kind": "part"}
+{"chunk": "yaba-guide-iphone11-screen#before-you-start", "source": "iPhone 11", "source_kind": "phone", "relation": "needs", "target": "KP-AP11-SCR", "target_kind": "part"}
+{"chunk": "yaba-guide-iphone11-port#before-you-start", "source": "iPhone 11", "source_kind": "phone", "relation": "needs", "target": "KP-AP11-PRT", "target_kind": "part"}
+{"chunk": "yaba-guide-iphone13-battery#before-you-start", "source": "iPhone 13", "source_kind": "phone", "relation": "needs", "target": "KP-AP13-BAT", "target_kind": "part"}
+{"chunk": "yaba-guide-iphone13-screen#before-you-start", "source": "iPhone 13", "source_kind": "phone", "relation": "needs", "target": "KP-AP13-SCR", "target_kind": "part"}
+{"chunk": "yaba-guide-iphone13-port#before-you-start", "source": "iPhone 13", "source_kind": "phone", "relation": "needs", "target": "KP-AP13-PRT", "target_kind": "part"}
+{"chunk": "yaba-guide-note12-battery#before-you-start", "source": "Redmi Note 12", "source_kind": "phone", "relation": "needs", "target": "KP-RN12-BAT", "target_kind": "part"}
+{"chunk": "yaba-guide-note12-screen#before-you-start", "source": "Redmi Note 12", "source_kind": "phone", "relation": "needs", "target": "KP-RN12-SCR", "target_kind": "part"}
+{"chunk": "yaba-guide-note12-port#before-you-start", "source": "Redmi Note 12", "source_kind": "phone", "relation": "needs", "target": "KP-RN12-PRT", "target_kind": "part"}
+{"chunk": "yaba-fault-battery-drains#bench-code", "source": "The battery is empty by midday", "source_kind": "fault", "relation": "mended by", "target": "KP-TS10-BAT", "target_kind": "part"}
+{"chunk": "yaba-fault-battery-drains#bench-code", "source": "The battery is empty by midday", "source_kind": "fault", "relation": "mended by", "target": "KP-TC20-BAT", "target_kind": "part"}
+{"chunk": "yaba-fault-not-charging#bench-code", "source": "The phone does not charge", "source_kind": "fault", "relation": "mended by", "target": "KP-TS10-PRT", "target_kind": "part"}
+{"chunk": "yaba-fault-not-charging#bench-code", "source": "The phone does not charge", "source_kind": "fault", "relation": "mended by", "target": "KP-TC20-PRT", "target_kind": "part"}
+{"chunk": "yaba-fault-swollen#bench-code", "source": "The back is lifting", "source_kind": "fault", "relation": "mended by", "target": "KP-TS10-BAT", "target_kind": "part"}
+{"chunk": "yaba-fault-swollen#bench-code", "source": "The back is lifting", "source_kind": "fault", "relation": "mended by", "target": "KP-TC20-BAT", "target_kind": "part"}
+{"chunk": "yaba-fault-black-screen#bench-code", "source": "The screen stays black, but it rings", "source_kind": "fault", "relation": "mended by", "target": "KP-TS10-SCR", "target_kind": "part"}
+{"chunk": "yaba-fault-black-screen#bench-code", "source": "The screen stays black, but it rings", "source_kind": "fault", "relation": "mended by", "target": "KP-TC20-SCR", "target_kind": "part"}
+{"chunk": "yaba-fault-touch-jumps#bench-code", "source": "The touch jumps or does not react", "source_kind": "fault", "relation": "mended by", "target": "KP-TS10-SCR", "target_kind": "part"}
+{"chunk": "yaba-fault-touch-jumps#bench-code", "source": "The touch jumps or does not react", "source_kind": "fault", "relation": "mended by", "target": "KP-TC20-SCR", "target_kind": "part"}
+{"chunk": "yaba-fault-hot#bench-code", "source": "The phone gets very hot", "source_kind": "fault", "relation": "mended by", "target": "KP-TS10-BAT", "target_kind": "part"}
+{"chunk": "yaba-fault-hot#bench-code", "source": "The phone gets very hot", "source_kind": "fault", "relation": "mended by", "target": "KP-TC20-BAT", "target_kind": "part"}
+{"chunk": "yaba-fault-no-sound#bench-code", "source": "Nobody hears the customer", "source_kind": "fault", "relation": "mended by", "target": "KP-TS10-PRT", "target_kind": "part"}
+{"chunk": "yaba-fault-no-sound#bench-code", "source": "Nobody hears the customer", "source_kind": "fault", "relation": "mended by", "target": "KP-TC20-PRT", "target_kind": "part"}
+{"chunk": "yaba-fault-restarts#bench-code", "source": "It switches itself off at 30 percent", "source_kind": "fault", "relation": "mended by", "target": "KP-TS10-BAT", "target_kind": "part"}
+{"chunk": "yaba-fault-restarts#bench-code", "source": "It switches itself off at 30 percent", "source_kind": "fault", "relation": "mended by", "target": "KP-TC20-BAT", "target_kind": "part"}
+{"chunk": "ikeja-supplier-adex#what-we-use-them-for", "source": "Adex Mobile", "source_kind": "supplier", "relation": "supplies", "target": "KP-TS10-BAT", "target_kind": "part"}
+{"chunk": "ikeja-supplier-adex#what-we-use-them-for", "source": "Adex Mobile", "source_kind": "supplier", "relation": "supplies", "target": "KP-TC20-BAT", "target_kind": "part"}
+{"chunk": "ikeja-supplier-adex#what-we-use-them-for", "source": "Adex Mobile", "source_kind": "supplier", "relation": "supplies", "target": "KP-IH30-BAT", "target_kind": "part"}
+{"chunk": "ikeja-supplier-adex#what-we-use-them-for", "source": "Adex Mobile", "source_kind": "supplier", "relation": "supplies", "target": "KP-IN30-BAT", "target_kind": "part"}
+{"chunk": "ikeja-supplier-adex#what-we-use-them-for", "source": "Adex Mobile", "source_kind": "supplier", "relation": "supplies", "target": "KP-TS10-PRT", "target_kind": "part"}
+{"chunk": "ikeja-supplier-adex#what-we-use-them-for", "source": "Adex Mobile", "source_kind": "supplier", "relation": "supplies", "target": "KP-IH30-PRT", "target_kind": "part"}
+{"chunk": "ikeja-supplier-adex#delivery-and-contact", "source": "Adex Mobile", "source_kind": "supplier", "relation": "contact", "target": "Mrs Adeyemi", "target_kind": "person"}
+{"chunk": "ikeja-supplier-greenfield#what-we-use-them-for", "source": "Greenfield Screens", "source_kind": "supplier", "relation": "supplies", "target": "KP-TS10-SCR", "target_kind": "part"}
+{"chunk": "ikeja-supplier-greenfield#what-we-use-them-for", "source": "Greenfield Screens", "source_kind": "supplier", "relation": "supplies", "target": "KP-TC20-SCR", "target_kind": "part"}
+{"chunk": "ikeja-supplier-greenfield#what-we-use-them-for", "source": "Greenfield Screens", "source_kind": "supplier", "relation": "supplies", "target": "KP-IH30-SCR", "target_kind": "part"}
+{"chunk": "ikeja-supplier-greenfield#what-we-use-them-for", "source": "Greenfield Screens", "source_kind": "supplier", "relation": "supplies", "target": "KP-SA14-SCR", "target_kind": "part"}
+{"chunk": "ikeja-supplier-greenfield#what-we-use-them-for", "source": "Greenfield Screens", "source_kind": "supplier", "relation": "supplies", "target": "KP-SA54-SCR", "target_kind": "part"}
+{"chunk": "ikeja-supplier-greenfield#what-we-use-them-for", "source": "Greenfield Screens", "source_kind": "supplier", "relation": "supplies", "target": "KP-RN12-SCR", "target_kind": "part"}
+{"chunk": "ikeja-supplier-greenfield#delivery-and-contact", "source": "Greenfield Screens", "source_kind": "supplier", "relation": "contact", "target": "Mr Bello", "target_kind": "person"}
+{"chunk": "ikeja-supplier-orchard#what-we-use-them-for", "source": "Orchard Parts", "source_kind": "supplier", "relation": "supplies", "target": "KP-AP11-BAT", "target_kind": "part"}
+{"chunk": "ikeja-supplier-orchard#what-we-use-them-for", "source": "Orchard Parts", "source_kind": "supplier", "relation": "supplies", "target": "KP-AP11-SCR", "target_kind": "part"}
+{"chunk": "ikeja-supplier-orchard#what-we-use-them-for", "source": "Orchard Parts", "source_kind": "supplier", "relation": "supplies", "target": "KP-AP13-BAT", "target_kind": "part"}
+{"chunk": "ikeja-supplier-orchard#what-we-use-them-for", "source": "Orchard Parts", "source_kind": "supplier", "relation": "supplies", "target": "KP-AP13-SCR", "target_kind": "part"}
+{"chunk": "ikeja-supplier-orchard#what-we-use-them-for", "source": "Orchard Parts", "source_kind": "supplier", "relation": "supplies", "target": "KP-AP11-PRT", "target_kind": "part"}
+{"chunk": "ikeja-supplier-orchard#delivery-and-contact", "source": "Orchard Parts", "source_kind": "supplier", "relation": "contact", "target": "Chidinma", "target_kind": "person"}
+{"chunk": "ikeja-supplier-sunrise#what-we-use-them-for", "source": "Sunrise Electronics", "source_kind": "supplier", "relation": "supplies", "target": "KP-SA14-BAT", "target_kind": "part"}
+{"chunk": "ikeja-supplier-sunrise#what-we-use-them-for", "source": "Sunrise Electronics", "source_kind": "supplier", "relation": "supplies", "target": "KP-SA54-BAT", "target_kind": "part"}
+{"chunk": "ikeja-supplier-sunrise#what-we-use-them-for", "source": "Sunrise Electronics", "source_kind": "supplier", "relation": "supplies", "target": "KP-SA14-PRT", "target_kind": "part"}
+{"chunk": "ikeja-supplier-sunrise#what-we-use-them-for", "source": "Sunrise Electronics", "source_kind": "supplier", "relation": "supplies", "target": "KP-SA54-PRT", "target_kind": "part"}
+{"chunk": "ikeja-supplier-sunrise#delivery-and-contact", "source": "Sunrise Electronics", "source_kind": "supplier", "relation": "contact", "target": "Mr Okafor", "target_kind": "person"}
+{"chunk": "ikeja-supplier-redline#what-we-use-them-for", "source": "Redline Trading", "source_kind": "supplier", "relation": "supplies", "target": "KP-RN12-BAT", "target_kind": "part"}
+{"chunk": "ikeja-supplier-redline#what-we-use-them-for", "source": "Redline Trading", "source_kind": "supplier", "relation": "supplies", "target": "KP-RN12-PRT", "target_kind": "part"}
+{"chunk": "ikeja-supplier-redline#delivery-and-contact", "source": "Redline Trading", "source_kind": "supplier", "relation": "contact", "target": "Zainab", "target_kind": "person"}
+{"chunk": "ikeja-supplier-greenloop#delivery-and-contact", "source": "Greenloop Recycling", "source_kind": "supplier", "relation": "contact", "target": "Mr Eze", "target_kind": "person"}
+{"chunk": "ikeja-supplier-swift#delivery-and-contact", "source": "Swift Riders", "source_kind": "supplier", "relation": "contact", "target": "Kunle", "target_kind": "person"}
+{"chunk": "ikeja-supplier-kolapo#delivery-and-contact", "source": "Kolapo Tools", "source_kind": "supplier", "relation": "contact", "target": "Mr Kolapo", "target_kind": "person"}
+{"chunk": "ikeja-supplier-safehands#delivery-and-contact", "source": "Safehands Insurance", "source_kind": "supplier", "relation": "contact", "target": "Mrs Lawal", "target_kind": "person"}
+{"chunk": "ikeja-guide-spark10-battery#before-you-start", "source": "Tecno Spark 10", "source_kind": "phone", "relation": "needs", "target": "KP-TS10-BAT", "target_kind": "part"}
+{"chunk": "ikeja-guide-spark10-screen#before-you-start", "source": "Tecno Spark 10", "source_kind": "phone", "relation": "needs", "target": "KP-TS10-SCR", "target_kind": "part"}
+{"chunk": "ikeja-guide-spark10-port#before-you-start", "source": "Tecno Spark 10", "source_kind": "phone", "relation": "needs", "target": "KP-TS10-PRT", "target_kind": "part"}
+{"chunk": "ikeja-guide-camon20-battery#before-you-start", "source": "Tecno Camon 20", "source_kind": "phone", "relation": "needs", "target": "KP-TC20-BAT", "target_kind": "part"}
+{"chunk": "ikeja-guide-camon20-screen#before-you-start", "source": "Tecno Camon 20", "source_kind": "phone", "relation": "needs", "target": "KP-TC20-SCR", "target_kind": "part"}
+{"chunk": "ikeja-guide-camon20-port#before-you-start", "source": "Tecno Camon 20", "source_kind": "phone", "relation": "needs", "target": "KP-TC20-PRT", "target_kind": "part"}
+{"chunk": "ikeja-guide-hot30-battery#before-you-start", "source": "Infinix Hot 30", "source_kind": "phone", "relation": "needs", "target": "KP-IH30-BAT", "target_kind": "part"}
+{"chunk": "ikeja-guide-hot30-screen#before-you-start", "source": "Infinix Hot 30", "source_kind": "phone", "relation": "needs", "target": "KP-IH30-SCR", "target_kind": "part"}
+{"chunk": "ikeja-guide-hot30-port#before-you-start", "source": "Infinix Hot 30", "source_kind": "phone", "relation": "needs", "target": "KP-IH30-PRT", "target_kind": "part"}
+{"chunk": "ikeja-guide-note30-battery#before-you-start", "source": "Infinix Note 30", "source_kind": "phone", "relation": "needs", "target": "KP-IN30-BAT", "target_kind": "part"}
+{"chunk": "ikeja-guide-note30-screen#before-you-start", "source": "Infinix Note 30", "source_kind": "phone", "relation": "needs", "target": "KP-IN30-SCR", "target_kind": "part"}
+{"chunk": "ikeja-guide-note30-port#before-you-start", "source": "Infinix Note 30", "source_kind": "phone", "relation": "needs", "target": "KP-IN30-PRT", "target_kind": "part"}
+{"chunk": "ikeja-guide-itela70-battery#before-you-start", "source": "itel A70", "source_kind": "phone", "relation": "needs", "target": "KP-IA70-BAT", "target_kind": "part"}
+{"chunk": "ikeja-guide-itela70-screen#before-you-start", "source": "itel A70", "source_kind": "phone", "relation": "needs", "target": "KP-IA70-SCR", "target_kind": "part"}
+{"chunk": "ikeja-guide-itela70-port#before-you-start", "source": "itel A70", "source_kind": "phone", "relation": "needs", "target": "KP-IA70-PRT", "target_kind": "part"}
+{"chunk": "ikeja-guide-galaxya14-battery#before-you-start", "source": "Samsung Galaxy A14", "source_kind": "phone", "relation": "needs", "target": "KP-SA14-BAT", "target_kind": "part"}
+{"chunk": "ikeja-guide-galaxya14-screen#before-you-start", "source": "Samsung Galaxy A14", "source_kind": "phone", "relation": "needs", "target": "KP-SA14-SCR", "target_kind": "part"}
+{"chunk": "ikeja-guide-galaxya14-port#before-you-start", "source": "Samsung Galaxy A14", "source_kind": "phone", "relation": "needs", "target": "KP-SA14-PRT", "target_kind": "part"}
+{"chunk": "ikeja-guide-galaxya54-battery#before-you-start", "source": "Galaxy A54", "source_kind": "phone", "relation": "needs", "target": "KP-SA54-BAT", "target_kind": "part"}
+{"chunk": "ikeja-guide-galaxya54-screen#before-you-start", "source": "Galaxy A54", "source_kind": "phone", "relation": "needs", "target": "KP-SA54-SCR", "target_kind": "part"}
+{"chunk": "ikeja-guide-galaxya54-port#before-you-start", "source": "Galaxy A54", "source_kind": "phone", "relation": "needs", "target": "KP-SA54-PRT", "target_kind": "part"}
+{"chunk": "ikeja-guide-iphone11-battery#before-you-start", "source": "iPhone 11", "source_kind": "phone", "relation": "needs", "target": "KP-AP11-BAT", "target_kind": "part"}
+{"chunk": "ikeja-guide-iphone11-screen#before-you-start", "source": "iPhone 11", "source_kind": "phone", "relation": "needs", "target": "KP-AP11-SCR", "target_kind": "part"}
+{"chunk": "ikeja-guide-iphone11-port#before-you-start", "source": "iPhone 11", "source_kind": "phone", "relation": "needs", "target": "KP-AP11-PRT", "target_kind": "part"}
+{"chunk": "ikeja-guide-iphone13-battery#before-you-start", "source": "iPhone 13", "source_kind": "phone", "relation": "needs", "target": "KP-AP13-BAT", "target_kind": "part"}
+{"chunk": "ikeja-guide-iphone13-screen#before-you-start", "source": "iPhone 13", "source_kind": "phone", "relation": "needs", "target": "KP-AP13-SCR", "target_kind": "part"}
+{"chunk": "ikeja-guide-iphone13-port#before-you-start", "source": "iPhone 13", "source_kind": "phone", "relation": "needs", "target": "KP-AP13-PRT", "target_kind": "part"}
+{"chunk": "ikeja-guide-note12-battery#before-you-start", "source": "Redmi Note 12", "source_kind": "phone", "relation": "needs", "target": "KP-RN12-BAT", "target_kind": "part"}
+{"chunk": "ikeja-guide-note12-screen#before-you-start", "source": "Redmi Note 12", "source_kind": "phone", "relation": "needs", "target": "KP-RN12-SCR", "target_kind": "part"}
+{"chunk": "ikeja-guide-note12-port#before-you-start", "source": "Redmi Note 12", "source_kind": "phone", "relation": "needs", "target": "KP-RN12-PRT", "target_kind": "part"}
+{"chunk": "ikeja-fault-battery-drains#bench-code", "source": "The battery is empty by midday", "source_kind": "fault", "relation": "mended by", "target": "KP-TS10-BAT", "target_kind": "part"}
+{"chunk": "ikeja-fault-battery-drains#bench-code", "source": "The battery is empty by midday", "source_kind": "fault", "relation": "mended by", "target": "KP-TC20-BAT", "target_kind": "part"}
+{"chunk": "ikeja-fault-not-charging#bench-code", "source": "The phone does not charge", "source_kind": "fault", "relation": "mended by", "target": "KP-TS10-PRT", "target_kind": "part"}
+{"chunk": "ikeja-fault-not-charging#bench-code", "source": "The phone does not charge", "source_kind": "fault", "relation": "mended by", "target": "KP-TC20-PRT", "target_kind": "part"}
+{"chunk": "ikeja-fault-swollen#bench-code", "source": "The back is lifting", "source_kind": "fault", "relation": "mended by", "target": "KP-TS10-BAT", "target_kind": "part"}
+{"chunk": "ikeja-fault-swollen#bench-code", "source": "The back is lifting", "source_kind": "fault", "relation": "mended by", "target": "KP-TC20-BAT", "target_kind": "part"}
+{"chunk": "ikeja-fault-black-screen#bench-code", "source": "The screen stays black, but it rings", "source_kind": "fault", "relation": "mended by", "target": "KP-TS10-SCR", "target_kind": "part"}
+{"chunk": "ikeja-fault-black-screen#bench-code", "source": "The screen stays black, but it rings", "source_kind": "fault", "relation": "mended by", "target": "KP-TC20-SCR", "target_kind": "part"}
+{"chunk": "ikeja-fault-touch-jumps#bench-code", "source": "The touch jumps or does not react", "source_kind": "fault", "relation": "mended by", "target": "KP-TS10-SCR", "target_kind": "part"}
+{"chunk": "ikeja-fault-touch-jumps#bench-code", "source": "The touch jumps or does not react", "source_kind": "fault", "relation": "mended by", "target": "KP-TC20-SCR", "target_kind": "part"}
+{"chunk": "ikeja-fault-hot#bench-code", "source": "The phone gets very hot", "source_kind": "fault", "relation": "mended by", "target": "KP-TS10-BAT", "target_kind": "part"}
+{"chunk": "ikeja-fault-hot#bench-code", "source": "The phone gets very hot", "source_kind": "fault", "relation": "mended by", "target": "KP-TC20-BAT", "target_kind": "part"}
+{"chunk": "ikeja-fault-no-sound#bench-code", "source": "Nobody hears the customer", "source_kind": "fault", "relation": "mended by", "target": "KP-TS10-PRT", "target_kind": "part"}
+{"chunk": "ikeja-fault-no-sound#bench-code", "source": "Nobody hears the customer", "source_kind": "fault", "relation": "mended by", "target": "KP-TC20-PRT", "target_kind": "part"}
+{"chunk": "ikeja-fault-restarts#bench-code", "source": "It switches itself off at 30 percent", "source_kind": "fault", "relation": "mended by", "target": "KP-TS10-BAT", "target_kind": "part"}
+{"chunk": "ikeja-fault-restarts#bench-code", "source": "It switches itself off at 30 percent", "source_kind": "fault", "relation": "mended by", "target": "KP-TC20-BAT", "target_kind": "part"}
+{"chunk": "ibadan-supplier-adex#what-we-use-them-for", "source": "ADEX MOBILE PARTS", "source_kind": "supplier", "relation": "supplies", "target": "KP-TS10-BAT", "target_kind": "part"}
+{"chunk": "ibadan-supplier-adex#what-we-use-them-for", "source": "ADEX MOBILE PARTS", "source_kind": "supplier", "relation": "supplies", "target": "KP-TC20-BAT", "target_kind": "part"}
+{"chunk": "ibadan-supplier-adex#what-we-use-them-for", "source": "ADEX MOBILE PARTS", "source_kind": "supplier", "relation": "supplies", "target": "KP-IH30-BAT", "target_kind": "part"}
+{"chunk": "ibadan-supplier-adex#what-we-use-them-for", "source": "ADEX MOBILE PARTS", "source_kind": "supplier", "relation": "supplies", "target": "KP-IN30-BAT", "target_kind": "part"}
+{"chunk": "ibadan-supplier-adex#what-we-use-them-for", "source": "ADEX MOBILE PARTS", "source_kind": "supplier", "relation": "supplies", "target": "KP-TS10-PRT", "target_kind": "part"}
+{"chunk": "ibadan-supplier-adex#what-we-use-them-for", "source": "ADEX MOBILE PARTS", "source_kind": "supplier", "relation": "supplies", "target": "KP-IH30-PRT", "target_kind": "part"}
+{"chunk": "ibadan-supplier-adex#delivery-and-contact", "source": "ADEX MOBILE PARTS", "source_kind": "supplier", "relation": "contact", "target": "Mrs Adeyemi", "target_kind": "person"}
+{"chunk": "ibadan-supplier-greenfield#what-we-use-them-for", "source": "Greenfield", "source_kind": "supplier", "relation": "supplies", "target": "KP-TS10-SCR", "target_kind": "part"}
+{"chunk": "ibadan-supplier-greenfield#what-we-use-them-for", "source": "Greenfield", "source_kind": "supplier", "relation": "supplies", "target": "KP-TC20-SCR", "target_kind": "part"}
+{"chunk": "ibadan-supplier-greenfield#what-we-use-them-for", "source": "Greenfield", "source_kind": "supplier", "relation": "supplies", "target": "KP-IH30-SCR", "target_kind": "part"}
+{"chunk": "ibadan-supplier-greenfield#what-we-use-them-for", "source": "Greenfield", "source_kind": "supplier", "relation": "supplies", "target": "KP-SA14-SCR", "target_kind": "part"}
+{"chunk": "ibadan-supplier-greenfield#what-we-use-them-for", "source": "Greenfield", "source_kind": "supplier", "relation": "supplies", "target": "KP-SA54-SCR", "target_kind": "part"}
+{"chunk": "ibadan-supplier-greenfield#what-we-use-them-for", "source": "Greenfield", "source_kind": "supplier", "relation": "supplies", "target": "KP-RN12-SCR", "target_kind": "part"}
+{"chunk": "ibadan-supplier-greenfield#delivery-and-contact", "source": "Greenfield", "source_kind": "supplier", "relation": "contact", "target": "Mr Bello", "target_kind": "person"}
+{"chunk": "ibadan-supplier-orchard#what-we-use-them-for", "source": "Orchard Parts Ltd", "source_kind": "supplier", "relation": "supplies", "target": "KP-AP11-BAT", "target_kind": "part"}
+{"chunk": "ibadan-supplier-orchard#what-we-use-them-for", "source": "Orchard Parts Ltd", "source_kind": "supplier", "relation": "supplies", "target": "KP-AP11-SCR", "target_kind": "part"}
+{"chunk": "ibadan-supplier-orchard#what-we-use-them-for", "source": "Orchard Parts Ltd", "source_kind": "supplier", "relation": "supplies", "target": "KP-AP13-BAT", "target_kind": "part"}
+{"chunk": "ibadan-supplier-orchard#what-we-use-them-for", "source": "Orchard Parts Ltd", "source_kind": "supplier", "relation": "supplies", "target": "KP-AP13-SCR", "target_kind": "part"}
+{"chunk": "ibadan-supplier-orchard#what-we-use-them-for", "source": "Orchard Parts Ltd", "source_kind": "supplier", "relation": "supplies", "target": "KP-AP11-PRT", "target_kind": "part"}
+{"chunk": "ibadan-supplier-orchard#delivery-and-contact", "source": "Orchard Parts Ltd", "source_kind": "supplier", "relation": "contact", "target": "Chidinma", "target_kind": "person"}
+{"chunk": "ibadan-supplier-sunrise#what-we-use-them-for", "source": "Sunrise electronics", "source_kind": "supplier", "relation": "supplies", "target": "KP-SA14-BAT", "target_kind": "part"}
+{"chunk": "ibadan-supplier-sunrise#what-we-use-them-for", "source": "Sunrise electronics", "source_kind": "supplier", "relation": "supplies", "target": "KP-SA54-BAT", "target_kind": "part"}
+{"chunk": "ibadan-supplier-sunrise#what-we-use-them-for", "source": "Sunrise electronics", "source_kind": "supplier", "relation": "supplies", "target": "KP-SA14-PRT", "target_kind": "part"}
+{"chunk": "ibadan-supplier-sunrise#what-we-use-them-for", "source": "Sunrise electronics", "source_kind": "supplier", "relation": "supplies", "target": "KP-SA54-PRT", "target_kind": "part"}
+{"chunk": "ibadan-supplier-sunrise#delivery-and-contact", "source": "Sunrise electronics", "source_kind": "supplier", "relation": "contact", "target": "Mr Okafor", "target_kind": "person"}
+{"chunk": "ibadan-supplier-redline#what-we-use-them-for", "source": "Redline Trading", "source_kind": "supplier", "relation": "supplies", "target": "KP-RN12-BAT", "target_kind": "part"}
+{"chunk": "ibadan-supplier-redline#what-we-use-them-for", "source": "Redline Trading", "source_kind": "supplier", "relation": "supplies", "target": "KP-RN12-PRT", "target_kind": "part"}
+{"chunk": "ibadan-supplier-redline#delivery-and-contact", "source": "Redline Trading", "source_kind": "supplier", "relation": "contact", "target": "Zainab", "target_kind": "person"}
+{"chunk": "ibadan-supplier-greenloop#delivery-and-contact", "source": "Greenloop Recycling", "source_kind": "supplier", "relation": "contact", "target": "Mr Eze", "target_kind": "person"}
+{"chunk": "ibadan-supplier-swift#delivery-and-contact", "source": "Swift Riders", "source_kind": "supplier", "relation": "contact", "target": "Kunle", "target_kind": "person"}
+{"chunk": "ibadan-supplier-kolapo#delivery-and-contact", "source": "Kolapo Tools", "source_kind": "supplier", "relation": "contact", "target": "Mr Kolapo", "target_kind": "person"}
+{"chunk": "ibadan-supplier-safehands#delivery-and-contact", "source": "Safehands Insurance", "source_kind": "supplier", "relation": "contact", "target": "Mrs Lawal", "target_kind": "person"}
+{"chunk": "ibadan-guide-spark10-battery#before-you-start", "source": "Tecno Spark 10", "source_kind": "phone", "relation": "needs", "target": "KP-TS10-BAT", "target_kind": "part"}
+{"chunk": "ibadan-guide-spark10-screen#before-you-start", "source": "Tecno Spark 10", "source_kind": "phone", "relation": "needs", "target": "KP-TS10-SCR", "target_kind": "part"}
+{"chunk": "ibadan-guide-spark10-port#before-you-start", "source": "Tecno Spark 10", "source_kind": "phone", "relation": "needs", "target": "KP-TS10-PRT", "target_kind": "part"}
+{"chunk": "ibadan-guide-camon20-battery#before-you-start", "source": "Tecno Camon 20", "source_kind": "phone", "relation": "needs", "target": "KP-TC20-BAT", "target_kind": "part"}
+{"chunk": "ibadan-guide-camon20-screen#before-you-start", "source": "Tecno Camon 20", "source_kind": "phone", "relation": "needs", "target": "KP-TC20-SCR", "target_kind": "part"}
+{"chunk": "ibadan-guide-camon20-port#before-you-start", "source": "Tecno Camon 20", "source_kind": "phone", "relation": "needs", "target": "KP-TC20-PRT", "target_kind": "part"}
+{"chunk": "ibadan-guide-hot30-battery#before-you-start", "source": "Infinix Hot 30", "source_kind": "phone", "relation": "needs", "target": "KP-IH30-BAT", "target_kind": "part"}
+{"chunk": "ibadan-guide-hot30-screen#before-you-start", "source": "Infinix Hot 30", "source_kind": "phone", "relation": "needs", "target": "KP-IH30-SCR", "target_kind": "part"}
+{"chunk": "ibadan-guide-hot30-port#before-you-start", "source": "Infinix Hot 30", "source_kind": "phone", "relation": "needs", "target": "KP-IH30-PRT", "target_kind": "part"}
+{"chunk": "ibadan-guide-note30-battery#before-you-start", "source": "Infinix Note 30", "source_kind": "phone", "relation": "needs", "target": "KP-IN30-BAT", "target_kind": "part"}
+{"chunk": "ibadan-guide-note30-screen#before-you-start", "source": "Infinix Note 30", "source_kind": "phone", "relation": "needs", "target": "KP-IN30-SCR", "target_kind": "part"}
+{"chunk": "ibadan-guide-note30-port#before-you-start", "source": "Infinix Note 30", "source_kind": "phone", "relation": "needs", "target": "KP-IN30-PRT", "target_kind": "part"}
+{"chunk": "ibadan-guide-itela70-battery#before-you-start", "source": "itel A70", "source_kind": "phone", "relation": "needs", "target": "KP-IA70-BAT", "target_kind": "part"}
+{"chunk": "ibadan-guide-itela70-screen#before-you-start", "source": "itel A70", "source_kind": "phone", "relation": "needs", "target": "KP-IA70-SCR", "target_kind": "part"}
+{"chunk": "ibadan-guide-itela70-port#before-you-start", "source": "itel A70", "source_kind": "phone", "relation": "needs", "target": "KP-IA70-PRT", "target_kind": "part"}
+{"chunk": "ibadan-guide-galaxya14-battery#before-you-start", "source": "Samsung A14", "source_kind": "phone", "relation": "needs", "target": "KP-SA14-BAT", "target_kind": "part"}
+{"chunk": "ibadan-guide-galaxya14-screen#before-you-start", "source": "Samsung A14", "source_kind": "phone", "relation": "needs", "target": "KP-SA14-SCR", "target_kind": "part"}
+{"chunk": "ibadan-guide-galaxya14-port#before-you-start", "source": "Samsung A14", "source_kind": "phone", "relation": "needs", "target": "KP-SA14-PRT", "target_kind": "part"}
+{"chunk": "ibadan-guide-galaxya54-battery#before-you-start", "source": "Samsung Galaxy A54", "source_kind": "phone", "relation": "needs", "target": "KP-SA54-BAT", "target_kind": "part"}
+{"chunk": "ibadan-guide-galaxya54-screen#before-you-start", "source": "Samsung Galaxy A54", "source_kind": "phone", "relation": "needs", "target": "KP-SA54-SCR", "target_kind": "part"}
+{"chunk": "ibadan-guide-galaxya54-port#before-you-start", "source": "Samsung Galaxy A54", "source_kind": "phone", "relation": "needs", "target": "KP-SA54-PRT", "target_kind": "part"}
+{"chunk": "ibadan-guide-iphone11-battery#before-you-start", "source": "iPhone 11", "source_kind": "phone", "relation": "needs", "target": "KP-AP11-BAT", "target_kind": "part"}
+{"chunk": "ibadan-guide-iphone11-screen#before-you-start", "source": "iPhone 11", "source_kind": "phone", "relation": "needs", "target": "KP-AP11-SCR", "target_kind": "part"}
+{"chunk": "ibadan-guide-iphone11-port#before-you-start", "source": "iPhone 11", "source_kind": "phone", "relation": "needs", "target": "KP-AP11-PRT", "target_kind": "part"}
+{"chunk": "ibadan-guide-iphone13-battery#before-you-start", "source": "iPhone 13", "source_kind": "phone", "relation": "needs", "target": "KP-AP13-BAT", "target_kind": "part"}
+{"chunk": "ibadan-guide-iphone13-screen#before-you-start", "source": "iPhone 13", "source_kind": "phone", "relation": "needs", "target": "KP-AP13-SCR", "target_kind": "part"}
+{"chunk": "ibadan-guide-iphone13-port#before-you-start", "source": "iPhone 13", "source_kind": "phone", "relation": "needs", "target": "KP-AP13-PRT", "target_kind": "part"}
+{"chunk": "ibadan-guide-note12-battery#before-you-start", "source": "Redmi Note 12", "source_kind": "phone", "relation": "needs", "target": "KP-RN12-BAT", "target_kind": "part"}
+{"chunk": "ibadan-guide-note12-screen#before-you-start", "source": "Redmi Note 12", "source_kind": "phone", "relation": "needs", "target": "KP-RN12-SCR", "target_kind": "part"}
+{"chunk": "ibadan-guide-note12-port#before-you-start", "source": "Redmi Note 12", "source_kind": "phone", "relation": "needs", "target": "KP-RN12-PRT", "target_kind": "part"}
+{"chunk": "ibadan-fault-battery-drains#bench-code", "source": "The battery is empty by midday", "source_kind": "fault", "relation": "mended by", "target": "KP-TS10-BAT", "target_kind": "part"}
+{"chunk": "ibadan-fault-battery-drains#bench-code", "source": "The battery is empty by midday", "source_kind": "fault", "relation": "mended by", "target": "KP-TC20-BAT", "target_kind": "part"}
+{"chunk": "ibadan-fault-not-charging#bench-code", "source": "The phone does not charge", "source_kind": "fault", "relation": "mended by", "target": "KP-TS10-PRT", "target_kind": "part"}
+{"chunk": "ibadan-fault-not-charging#bench-code", "source": "The phone does not charge", "source_kind": "fault", "relation": "mended by", "target": "KP-TC20-PRT", "target_kind": "part"}
+{"chunk": "ibadan-fault-swollen#bench-code", "source": "The back is lifting", "source_kind": "fault", "relation": "mended by", "target": "KP-TS10-BAT", "target_kind": "part"}
+{"chunk": "ibadan-fault-swollen#bench-code", "source": "The back is lifting", "source_kind": "fault", "relation": "mended by", "target": "KP-TC20-BAT", "target_kind": "part"}
+{"chunk": "ibadan-fault-black-screen#bench-code", "source": "The screen stays black, but it rings", "source_kind": "fault", "relation": "mended by", "target": "KP-TS10-SCR", "target_kind": "part"}
+{"chunk": "ibadan-fault-black-screen#bench-code", "source": "The screen stays black, but it rings", "source_kind": "fault", "relation": "mended by", "target": "KP-TC20-SCR", "target_kind": "part"}
+{"chunk": "ibadan-fault-touch-jumps#bench-code", "source": "The touch jumps or does not react", "source_kind": "fault", "relation": "mended by", "target": "KP-TS10-SCR", "target_kind": "part"}
+{"chunk": "ibadan-fault-touch-jumps#bench-code", "source": "The touch jumps or does not react", "source_kind": "fault", "relation": "mended by", "target": "KP-TC20-SCR", "target_kind": "part"}
+{"chunk": "ibadan-fault-hot#bench-code", "source": "The phone gets very hot", "source_kind": "fault", "relation": "mended by", "target": "KP-TS10-BAT", "target_kind": "part"}
+{"chunk": "ibadan-fault-hot#bench-code", "source": "The phone gets very hot", "source_kind": "fault", "relation": "mended by", "target": "KP-TC20-BAT", "target_kind": "part"}
+{"chunk": "ibadan-fault-no-sound#bench-code", "source": "Nobody hears the customer", "source_kind": "fault", "relation": "mended by", "target": "KP-TS10-PRT", "target_kind": "part"}
+{"chunk": "ibadan-fault-no-sound#bench-code", "source": "Nobody hears the customer", "source_kind": "fault", "relation": "mended by", "target": "KP-TC20-PRT", "target_kind": "part"}
+{"chunk": "ibadan-fault-restarts#bench-code", "source": "It switches itself off at 30 percent", "source_kind": "fault", "relation": "mended by", "target": "KP-TS10-BAT", "target_kind": "part"}
+{"chunk": "ibadan-fault-restarts#bench-code", "source": "It switches itself off at 30 percent", "source_kind": "fault", "relation": "mended by", "target": "KP-TC20-BAT", "target_kind": "part"}
+{"chunk": "yaba-supplier-greenloop#what-we-use-them-for", "source": "Greenloop Recycling", "source_kind": "supplier", "relation": "supplies", "target": "KP-TS10-BAT", "target_kind": "part"}
+{"chunk": "ikeja-supplier-redline#our-experience", "source": "Redline Trading", "source_kind": "supplier", "relation": "supplies", "target": "KP-IH30-PRT", "target_kind": "part"}
+{"chunk": "ibadan-guide-iphone13-screen#before-you-start", "source": "iPhone 13", "source_kind": "phone", "relation": "needs", "target": "KP-AP11-SCR", "target_kind": "part"}
+{"chunk": "yaba-fault-hot#check-first", "source": "The phone gets very hot", "source_kind": "fault", "relation": "mended by", "target": "KP-RN12-SCR", "target_kind": "part"}
