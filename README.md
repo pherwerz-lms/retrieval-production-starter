@@ -28,3 +28,7 @@ docker compose up -d --build --wait
 The passwords in `compose.yaml` and `db/roles.sql` are only for practice. The database can be reached only from inside, and the API only from your own computer.
 
 When you are done, `docker compose down --volumes --rmi local` removes everything but this folder.
+
+## Licence
+
+The code and the invented data in this repository are under the MIT licence: see `LICENSE`. You may copy, change and publish them, as long as the notice stays.
